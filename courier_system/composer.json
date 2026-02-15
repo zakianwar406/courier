@@ -1,0 +1,19 @@
+{
+    "name": "courier/management-system",
+    "description": "A comprehensive courier management system",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "authors": [
+        {
+            "name": "Swift Courier Services"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}

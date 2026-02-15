@@ -1,0 +1,49 @@
+COURIER MANAGEMENT SYSTEM - INSTALLATION GUIDE
+===============================================
+
+QUICK START GUIDE:
+
+1. IMPORT DATABASE
+   - Open phpMyAdmin or MySQL command line
+   - Create database: courier_management_system
+   - Import the provided SQL file: courier_management_system.sql
+   - Default admin: username=admin, password=admin123
+
+2. INSTALL PHPMAILER
+   - Open terminal in project folder
+   - Run: composer install
+   (If composer is not installed, download from getcomposer.org)
+
+3. CONFIGURE DATABASE
+   - Edit config/database.php
+   - Update DB_HOST, DB_USER, DB_PASS, DB_NAME with your credentials
+
+4. CONFIGURE EMAIL (Optional but recommended)
+   - Edit config/email.php
+   - Add your SMTP details (Gmail, Outlook, or your mail server)
+   - For Gmail: Enable 2FA and create App Password
+
+5. SET UP WEB SERVER
+   - Copy entire courier_system folder to your web root:
+     * XAMPP: htdocs/courier_system
+     * WAMP: www/courier_system
+     * LAMP: /var/www/html/courier_system
+
+6. ACCESS THE SYSTEM
+   - Open browser: http://localhost/courier_system/
+   - Admin login: http://localhost/courier_system/admin/login.php
+   - Username: admin | Password: admin123
+
+IMPORTANT NOTES:
+- PHP 7.4 or higher required
+- MySQL 5.7+ or MariaDB 10.2+ required
+- Enable PHP extensions: mysqli, pdo, mbstring
+- Make sure mod_rewrite is enabled in Apache
+- For production, change default admin password immediately
+
+TROUBLESHOOTING:
+- If email not working: Check SMTP settings and firewall
+- Database error: Verify credentials and database exists
+- Page not found: Check .htaccess and mod_rewrite
+
+For detailed documentation, see README.md
